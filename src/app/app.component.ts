@@ -6,5 +6,12 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'my-portfolio';
+  title = 'portfolio-website';
+
+  downloadResume() {
+    const link = document.createElement('a');
+    link.setAttribute('href', 'assets/resume/resume_sushan_2024.pdf');
+    link.setAttribute('download', 'Resume-Sushan.pdf');
+    link.click();
+  }
 }
