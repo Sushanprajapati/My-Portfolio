@@ -1,1 +1,118 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: 'Arial', sans-serif;
+}
+
+.app-container {
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Navigation Bar */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background-color: #1f1f1f;
+  padding: 15px 0;
+  text-align: right;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style-type: none;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:active,
+nav ul li a:hover {
+  color: #007bff;
+}
+
+/* Sections */
+section {
+  padding: 100px 0;
+}
+
+#about {
+  text-align: center;
+}
+
+.portrait {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+}
+
+.resume-btn {
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+.resume-btn:hover {
+  background-color: #0056b3;
+}
+
+#skills ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+#skills ul li {
+  font-size: 1.1rem;
+  padding: 10px 0;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+/* Footer */
+footer {
+  background-color: #1f1f1f;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+footer h2 {
+  color: #007bff;
+}
+
+footer p {
+  font-size: 1rem;
+}
+
+/* Scroll Highlight */
+.nav-link.active {
+  color: #007bff;
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
