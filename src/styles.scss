@@ -1,0 +1,29 @@
+@import 'custom-theme';
+@import '~bootstrap/dist/css/bootstrap.min.css';
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans",
+                Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+// Custom Scroll Bar for sidebar(Doesn't work if kept in particular component's css)
+/* width */
+.sidenav ::-webkit-scrollbar {
+  width: 7px;
+}
+
+/* Handle */
+.sidenav ::-webkit-scrollbar-thumb {
+  background: #43936F;
+  border-radius: 5px;
+}
+
+/* Handle on hover */
+.sidenav ::-webkit-scrollbar-thumb:hover {
+  opacity: 0.8;
+}

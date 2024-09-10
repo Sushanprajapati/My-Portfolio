@@ -28,8 +28,23 @@ $my-portfolio-theme: mat.define-light-theme((
   )
 ));
 
+//Defining Dark Theme
+$my-portfolio-dark-theme: mat.define-dark-theme((
+  color: (
+    primary: $my-portfolio-primary,
+    accent: $my-portfolio-accent,
+    warn: $my-portfolio-warn,
+  )
+));
+
 // Include theme styles for core and each component used in your app.
 // Alternatively, you can import and @include the theme mixins for each component
 // that you are using.
-@include mat.all-component-themes($my-portfolio-theme);
 
+.theme-dark {
+  @include mat.all-component-themes($my-portfolio-dark-theme);
+}
+
+.theme-light {
+  @include mat.all-component-themes($my-portfolio-theme);
+}
