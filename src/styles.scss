@@ -18,6 +18,34 @@ body {
   font-weight: bold;
 }
 
+.main-wrapper {
+  background-color: #ffffff;
+}
+
+h2.heading {
+  font-size: 30px !important;
+  letter-spacing: 1px;
+}
+
+.about-me-section, .resume-download-section {
+  background-color: #FAFAFA;
+}
+
+.about-me-button a span, .resume-button a span{
+  font-weight: 500;
+  letter-spacing: 1.25px;
+  color: #ffffff;
+}
+
+.btn-primary {
+  background-color: #55B789;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #4AA379 ;
+}
+
 // Custom Scroll Bar for sidebar(Doesn't work if kept in particular component's css)
 /* width */
 .sidenav ::-webkit-scrollbar {
@@ -92,11 +120,11 @@ body .theme-dark {
 
 
   /* About me Dark Theme Starts */
-  .about-me-section {
+  .about-me-section, .resume-download-section {
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
   }
 
-  .about-me-section, .overview-section {
+  .about-me-section, .overview-section, .resume-download-section, .resume-section {
     background-color: #101921;
   }
 
@@ -125,5 +153,23 @@ body .theme-dark {
   .footer-hr {
     display: block;
     color: rgba(255, 255, 255, 0.2);
+  }
+
+  // Resume Component
+  .resume-container {
+    background-color: #151E29;
+    color: #B9BCBF;
+
+    h1, h2, h3 {
+      color: #ffffff;
+    }
+
+    h4, h2.designation, .resume-header a {
+      color: #D0D2D1;
+    }
+
+    .resume-skills, .resume-experience, .resume-summary {
+      border-bottom: 1px solid rgba(51, 51, 51, 0.4);
+    }
   }
 }

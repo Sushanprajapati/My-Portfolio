@@ -1,0 +1,119 @@
+@import "src/styles";
+
+*, h4.exp-title {
+  font-size: 16px;
+  letter-spacing: 0.3px;
+  line-height: 1.6;
+}
+
+.resume-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.resume-header {
+  text-align: center;
+  border-bottom: 2px solid #333;
+  padding-bottom: 20px;
+}
+
+.resume-header h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+.resume-header h2 {
+  font-size: 20px;
+  color: #555;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.resume-header p, .resume-education p {
+  margin: 0;
+}
+
+.resume-header a{
+  text-decoration: none;
+  color: #000000;
+}
+
+.resume-header a:hover {
+  color: $primary-background-color;
+  animation: 0.5s ease-in;
+}
+
+.resume-summary {
+  margin-top: 30px;
+  border-bottom: 1px solid rgba(51, 51, 51, 0.1);
+}
+
+.resume-skills, .resume-experience {
+  margin-top: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(51, 51, 51, 0.1);
+
+  ul {
+    line-height: 1px;
+  }
+}
+
+.resume-education {
+  margin-top: 30px;
+  padding-bottom: 30px;
+}
+
+h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.skills-table td {
+  padding: 8px 0;
+  vertical-align: top;
+}
+
+.skills-table td:nth-child(2) {
+  padding-left: 15px;
+}
+
+h4.exp-title {
+  font-size: 18px !important;
+}
+
+.education-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  .degree {
+    flex: 1;
+  }
+
+  .date {
+    text-align: right;
+  }
+}
+
+// For mobile devices
+@media (max-width: 768px) {
+  .education-container {
+    flex-direction: column;
+
+    .date {
+      text-align: left;
+    }
+  }
+}
