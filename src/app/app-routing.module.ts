@@ -13,8 +13,8 @@ const routes: Routes = [
   { path: 'resume', component: ResumeComponent},
   { path: 'contact', component: ContactComponent},
 
-  { path: '', redirectTo: '/home', pathMatch: 'full'}, // Redirect to 'about' by default
-  { path: '**', redirectTo: '/home' }  // Redirect to 'about' to handle 404
+  { path: '', redirectTo: '/about', pathMatch: 'full'}, // Redirect to 'about' by default
+  { path: '**', redirectTo: '/about' }  // Redirect to 'about' to handle 404
 ];
 
 @NgModule({

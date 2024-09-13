@@ -4,7 +4,7 @@ import { Observable } from 'rxjs';
 import { map, shareReplay } from 'rxjs/operators';
 import {FormControl} from "@angular/forms";
 import {OverlayContainer} from "@angular/cdk/overlay";
-import {Router} from "@angular/router";
+import {NavigationEnd, Router} from "@angular/router";
 import {MatSidenav} from "@angular/material/sidenav";
 
 @Component({
@@ -20,6 +20,9 @@ export class NavigationComponent {
   darkClass = 'theme-dark';
   lightClass = 'theme-light';
   activeTab: string = 'about';
+  currentRoute: string = 'about';
+  currentYear: number = new Date().getFullYear();
+  name: string = 'Sushan Prajapati';
 
   isHandset$: Observable<boolean> = this.breakpointObserver.observe(Breakpoints.Handset)
     .pipe(
@@ -35,6 +38,11 @@ export class NavigationComponent {
 
   ngOnInit() {
     this.cdr.detectChanges();
+    this.router.events.subscribe(event => {
+      if (event instanceof NavigationEnd) {
+        this.activeTab = event.urlAfterRedirects.slice(1, event.urlAfterRedirects.length);
+      }
+    });
     this.themeToggler.valueChanges.subscribe((currentMode) => {
       this.className = currentMode ? this.darkClass : this.lightClass;
 
