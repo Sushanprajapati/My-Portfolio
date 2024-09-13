@@ -1,6 +1,9 @@
 @import 'custom-theme';
 @import '~bootstrap/dist/css/bootstrap.min.css';
 
+$primary-background-color: #55B789;
+$primary-text-color: #ffffff;
+
 html, body {
   height: 100%;
 }
@@ -9,6 +12,10 @@ body {
   margin: 0;
   font-family: "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans",
                 Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.font-weight-bold {
+  font-weight: bold;
 }
 
 // Custom Scroll Bar for sidebar(Doesn't work if kept in particular component's css)
@@ -26,4 +33,97 @@ body {
 /* Handle on hover */
 .sidenav ::-webkit-scrollbar-thumb:hover {
   opacity: 0.8;
+}
+
+
+/* Dark theme overrides */
+body .theme-dark {
+
+  /* Navigation Dark Theme Starts */
+  .sidenav ::-webkit-scrollbar-thumb {
+    background: #283444;
+  }
+
+  .sidenav-container {
+    background-color: #1E2A3A;
+    color: #ffffff;
+  }
+
+  .sidenav {
+    background-color: #1E2A3A;
+  }
+
+  .nav-contents {
+    background-color: #1E2A3A;
+  }
+
+  .links-box {
+    background-color: $primary-background-color;
+  }
+
+  .links-box svg path {
+    fill: #ffffff; /* Change icons to white */
+  }
+
+  .links-box:hover {
+    opacity: 1;
+  }
+
+  .links-box:hover svg path {
+    fill: #ffffff !important;
+  }
+
+  .nav-item.active .nav-link, .nav-item.active .nav-link svg path {
+    color: $primary-background-color !important;
+    fill: $primary-background-color !important;
+  }
+
+  .nav-link:hover, .nav-link:hover svg path {
+    color: #ffffff;
+    fill: #ffffff !important;
+  }
+
+  .footer {
+    background-color: #101921;
+    color: #707574;
+  }
+
+  /* Navigation Dark Theme Ends */
+
+
+  /* About me Dark Theme Starts */
+  .about-me-section {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .about-me-section, .overview-section {
+    background-color: #101921;
+  }
+
+  .about-me-button .btn-secondary{
+    background-color: #2E435D;
+    border: none;
+  }
+
+  .about-me-button .btn-secondary:hover{
+    background-color: #47596F;
+    transition: 0.2s ease-out;
+  }
+
+  .profile-image {
+    filter: drop-shadow(5px 5px 15px rgba(255, 255, 255, 0.3)); /* Shadow settings */
+  }
+
+  .summary, .what-i-do, .skills-item {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  .skill-title {
+    color: #ffffff !important;
+  }
+
+  .footer-hr {
+    display: block;
+    color: rgba(255, 255, 255, 0.2);
+  }
 }

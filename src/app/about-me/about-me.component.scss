@@ -1,0 +1,80 @@
+.main-wrapper {
+  background-color: #ffffff;
+}
+
+.about-me-section {
+  background-color: #FAFAFA;
+}
+
+.name, h2.section-title {
+  font-size: 30px;
+  letter-spacing: 1.5px;
+}
+
+.designation {
+  margin-top: 0.5em;
+  font-size: 22px;
+  letter-spacing: 1px;
+  font-weight: 200;
+}
+
+.summary, .what-i-do {
+  line-height: 2;
+  font-size: 15px;
+  letter-spacing: 0.15px;
+  color: #4F4E4E;
+}
+
+.about-me-button a span{
+  font-weight: 500;
+  letter-spacing: 1.25px;
+}
+
+.btn-primary {
+  background-color: #55B789;
+  border: none;
+}
+
+.profile-image {
+  height: 250px;
+  filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.5)); /* Shadow settings */
+}
+
+.font-weight-bold {
+  font-weight: bold;
+}
+
+.section-title {
+  position: relative; /* to position the pseudo-element correctly */
+  padding-left: 15px;
+}
+
+.section-title::before {
+  content: '';
+  position: absolute; /* Absolutely position it */
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  background-color: #55B789; /* Set the color of the line */
+}
+
+.skills-item {
+  color: #4F4E4E;
+  letter-spacing: 0.5px;
+  line-height: 1.5em;
+  margin-bottom: 2rem;
+
+  .skill-title {
+    font-size: 20px;
+    color: #000000;
+    font-weight: 500;
+  }
+}
+
+.footer-hr {
+  display: none;
+}
+
+
+

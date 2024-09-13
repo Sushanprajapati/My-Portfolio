@@ -101,18 +101,23 @@
     </div>
   </mat-sidenav>
   <mat-sidenav-content>
-    <mat-toolbar class="custom-toolbar">
+    <mat-toolbar class="custom-toolbar" *ngIf="isHandset$ | async">
       <button
         type="button"
         aria-label="Toggle sidenav"
         mat-icon-button
-        (click)="drawer.toggle()"
-        *ngIf="isHandset$ | async">
+        (click)="drawer.toggle()">
         <mat-icon aria-label="Side nav toggle icon">menu</mat-icon>
       </button>
-      <span>My Portfolio</span>
+      <span class="ms-2">My Portfolio</span>
     </mat-toolbar>
     <!-- Add Content Here -->
     <router-outlet></router-outlet>
+
+    <footer class="footer text-center py-4">
+      <small class="copyright">
+        Copyright &copy; {{ currentYear + ' ' + name}}. All rights reserved.
+      </small>
+    </footer>
   </mat-sidenav-content>
 </mat-sidenav-container>
