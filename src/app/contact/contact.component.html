@@ -1,3 +1,4 @@
+<p-toast></p-toast>
 <div class="main-wrapper">
   <section class="contact-section p-3 p-lg-5">
     <div class="container text-center contact-header">
@@ -44,27 +45,51 @@
   </section>
   <section class="contact-form-section p-3 p-lg-5">
     <div class="container">
-        <form class="col-lg-8 mx-lg-auto form-container">
+        <form class="col-lg-8 mx-lg-auto form-container" [formGroup]="contactForm">
           <div class="row">
             <h2 class="heading mb-3 text-center">Get In Touch</h2>
             <div class="mb-3 col-12 col-md-6">
                 <label for="name" class="form-label">Name</label>
-                <input class="form-control" id="name" aria-describedby="name">
+                <input class="form-control" id="name" aria-describedby="name" formControlName="name" required>
+              <span
+                *ngIf="
+                    submitted ||
+                    form['name'].dirty ||
+                    form['name'].touched" class="text-danger">
+                <small *ngIf="form['name'].errors && form['name'].errors?.['required']">Name is required !</small>
+                </span>
             </div>
             <div class="mb-3 col-12 col-md-6">
                 <label for="Email" class="form-label">Email address</label>
-                <input type="email" class="form-control" id="Email" aria-describedby="emailHelp">
+                <input type="email" class="form-control" id="Email" aria-describedby="emailHelp" formControlName="email" required>
+               <span
+                *ngIf="
+                    submitted ||
+                    form['email'].dirty ||
+                    form['email'].touched" class="text-danger">
+                <small *ngIf="form['email'].errors && form['email'].errors?.['required']">Email is required !</small>
+                </span>
             </div>
             <div class="mb-3 col-12">
               <label for="subjectToDiscuss" class="form-label">Subject you want to discuss!</label>
-              <input class="form-control" id="subjectToDiscuss">
+              <input class="form-control" id="subjectToDiscuss" formControlName="subject">
             </div>
             <div class="mb-3 col-12">
               <label class="form-label" for="message">Enter your message</label>
-              <textarea class="form-control text-area" id="message"></textarea>
+              <textarea class="form-control text-area" id="message" formControlName="message" required></textarea>
+              <span
+                *ngIf="
+                    submitted ||
+                    form['message'].dirty ||
+                    form['message'].touched" class="text-danger">
+                <small *ngIf="form['message'].errors && form['message'].errors?.['required']">Message is required !</small>
+                </span>
             </div>
             <div class="col-12">
-              <button type="submit" class="btn btn-primary submit-button">Send Now</button>
+              <button type="submit" class="btn btn-primary submit-button" (click)="sendMessage()" [disabled]="submitted">
+                <span *ngIf="submitted" class="spinner-border spinner-border-sm" aria-hidden="true"></span>
+                Send Now
+              </button>
             </div>
           </div>
         </form>
