@@ -4,6 +4,10 @@
   line-height: 1.6;
 }
 
+.text-danger {
+  color: red !important;
+}
+
 .contact-header {
   a {
     text-decoration: none;
@@ -30,7 +34,9 @@
   border-color: #55B789;
 }
 
-.submit-button {
+.submit-button, .submit-button:disabled {
   font-weight: 500;
   letter-spacing: 0.6px;
+  background-color: #55B789;
+  cursor: pointer !important;
 }

@@ -18,6 +18,8 @@ import { AboutMeComponent } from './about-me/about-me.component';
 import { PortfolioComponent } from './portfolio/portfolio.component';
 import { ContactComponent } from './contact/contact.component';
 import { ResumeComponent } from './resume/resume.component';
+import {HttpClientModule} from "@angular/common/http";
+import {ToastModule} from "primeng/toast";
 
 @NgModule({
   declarations: [
@@ -28,20 +30,22 @@ import { ResumeComponent } from './resume/resume.component';
     ContactComponent,
     ResumeComponent
   ],
-    imports: [
-        BrowserModule,
-        BrowserAnimationsModule,
-        AppRoutingModule,
-        LayoutModule,
-        MatToolbarModule,
-        MatButtonModule,
-        MatSidenavModule,
-        MatIconModule,
-        MatListModule,
-        MatSlideToggleModule,
-        ReactiveFormsModule,
-        RouterModule
-    ],
+  imports: [
+    BrowserModule,
+    BrowserAnimationsModule,
+    AppRoutingModule,
+    LayoutModule,
+    MatToolbarModule,
+    MatButtonModule,
+    MatSidenavModule,
+    MatIconModule,
+    MatListModule,
+    MatSlideToggleModule,
+    ReactiveFormsModule,
+    RouterModule,
+    HttpClientModule,
+    ToastModule
+  ],
   providers: [],
   bootstrap: [AppComponent]
 })
