@@ -20,6 +20,7 @@ import { ContactComponent } from './contact/contact.component';
 import { ResumeComponent } from './resume/resume.component';
 import {HttpClientModule} from "@angular/common/http";
 import {ToastModule} from "primeng/toast";
+import {CardModule} from "primeng/card";
 
 @NgModule({
   declarations: [
@@ -44,7 +45,8 @@ import {ToastModule} from "primeng/toast";
     ReactiveFormsModule,
     RouterModule,
     HttpClientModule,
-    ToastModule
+    ToastModule,
+    CardModule
   ],
   providers: [],
   bootstrap: [AppComponent]
