@@ -26,8 +26,8 @@ export class PortfolioComponent implements OnInit {
       title: 'Project 3',
       description: 'Application for Sports Services, offering information about the services provided by the business.',
       imageUrl: 'assets/images/sport.jpg',
-      pageUrl: 'assets/webpages/Solid/bootstrap.html',
-      repoUrl: 'https://gitlab.com/single-page-web-designs/getting-started-with-bootstrap'
+      pageUrl: 'assets/webpages/Sports/sports.html',
+      repoUrl: 'https://gitlab.com/single-page-web-designs/sports-performance-services'
     },
     {
       title: 'Project 4',

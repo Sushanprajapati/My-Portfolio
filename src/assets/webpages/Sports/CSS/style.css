@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: url(../Images/bg.jpg) repeat-x #C0C0C0;
+    font-family: sans-serif;
+    line-height: 1.6;
+}
+
+#main {
+    background: white;
+    margin: auto;
+    max-width: 100%;
+    padding: 15px;
+}
+
+header {
+    border-bottom: 7px solid #C0C0C0;
+    padding-bottom: 15px;
+}
+
+.logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.contact {
+    color: #054470;
+    margin-top: 10px;
+}
+
+.menu {
+    margin-top: 0;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu ul li {
+    margin-bottom: 5px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: white;
+    background: #2E6184;
+    padding: 8px 15px;
+    display: block;
+}
+
+.menu ul li a:hover, .menu ul li.active a {
+    background: #C0C0C0;
+    color: #000000;
+}
+
+#slider img {
+    max-width: 100%;
+    height: auto;
+}
+
+#content {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#content_left {
+    padding-left: 1.5rem;
+}
+
+#content_left, #content_right {
+    background: white;
+    margin-bottom: 20px;
+}
+
+#content_left h2, #content_right h2 {
+    color: #0F77BE;
+    text-shadow: 1px 0px 1px;
+}
+
+#content_right ul {
+    list-style: none;
+}
+
+#content_right {
+    margin-left: 1.5rem;
+}
+
+#content_right a {
+    text-decoration: none;
+    color: #2E6184;
+}
+
+#content_right a:hover {
+    color: darkgoldenrod;
+}
+
+h4 {
+    margin-top: 2rem;
+    font-weight: bolder !important;
+}
+
+footer {
+    background: #044470;
+    color: white;
+    font-size: 12px;
+    padding: 10px;
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+    #main {
+        max-width: 940px;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu {
+        margin-top: 5rem;
+    }
+
+    .menu ul {
+        display: flex;
+    }
+
+    .menu ul li {
+        margin-right: 10px;
+        margin-bottom: 0;
+    }
+
+    #content {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #content_left {
+        width: 65%;
+        padding-right: 20px;
+        border-right: 1px dotted black;
+    }
+
+    #content_right {
+        width: 30%;
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+    }
+}
