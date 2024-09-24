@@ -38,7 +38,7 @@ export class PortfolioComponent implements OnInit {
     },
     {
       title: 'Project 5',
-      description: 'Single Page Application for medical institution adpoting mobile first approach.',
+      description: 'Single Page Application for medical institution adopting mobile first approach.',
       imageUrl: 'assets/images/medical.jpg',
       pageUrl: 'assets/webpages/Medical/medical.html',
       repoUrl: 'https://gitlab.com/single-page-web-designs/medilab'
