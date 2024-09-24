@@ -1,0 +1,124 @@
+* {
+    font-family: sans-serif, SansSerif;
+    font-size: 16px;
+}
+
+.navbar-default {
+    background-color: rgb(42,90,104);
+    border: none;
+}
+
+.navbar-default .navbar-nav li a {
+    color: #ffffff;
+}
+
+.navbar-default .navbar-nav .active a, .navbar-default .navbar-nav .open a {
+    color: #ffffff;
+    background-color: #2A737E;
+}
+
+.navbar-default .navbar-nav .open a, .navbar-default .navbar-nav .open a:focus,
+.navbar-default .navbar-nav .open a:hover {
+    color: #ffffff;
+    background-color: rgb(42,90,104);
+    border: none;
+}
+
+.navbar-default .navbar-nav li a:hover, .navbar-default .navbar-nav .active a:hover {
+    color: #ffffff;
+    transition: 0.5s ease-out;
+    background-color: #2A737E;
+}
+
+.navbar-nav li .dropdown-menu {
+    color: #ffffff;
+    background-color: #2A737E;
+}
+
+.navbar-nav li .dropdown-menu a:hover {
+    color: silver;
+}
+
+.home {
+    background-image: url('images/bg-banner.jpg');
+    background-size: cover;
+}
+
+.header-bg {
+    background-color: rgba(42,90,104,0.8);
+    min-height: 450px;
+}
+
+.header {
+    color: #ffffff;
+    padding-top: 8rem;
+}
+
+.btn-primary, .btn-primary:hover {
+    font-size: 16px;
+    margin-top: 3rem;
+    background-color: #0DADAD;
+    border: none;
+}
+
+.btn-link {
+    margin-top: 3rem;
+    color: #ffffff;
+}
+
+
+.services {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.bg-primary {
+    background-color: #0CB8B6;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.bg-info {
+    margin-top: 3rem;
+    background-color: #2E5C6A;
+    color: #ffffff;
+}
+
+.bg-info a {
+    color: #ffffff;
+}
+
+.bg-info a:hover {
+    color: silver;
+    text-decoration: none;
+    transition: 0.3s ease-out;
+}
+
+.btn-social-icon {
+    font-size: 22px;
+}
+
+blockquote footer {
+    color: silver;
+}
+
+#about, #doctors, #testimonial, #contact {
+    margin-top: 3rem;
+}
+
+@media (max-width: 767px) {
+    .navbar-default .navbar-nav .open a, .navbar-default .navbar-nav .open a:focus,
+    .navbar-default .navbar-nav .open a:hover {
+        color: #ffffff;
+        background-color: rgb(42,90,104);
+        border: none;
+    }
+
+    .navbar-default .navbar-nav .open .dropdown-menu li a{
+        color: #ffffff;
+    }
+
+    .navbar-default .navbar-nav .open .dropdown-menu li a:hover {
+        color: silver;
+    }
+}
