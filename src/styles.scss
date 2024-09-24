@@ -10,6 +10,30 @@ html, body {
   height: 100%;
 }
 
+.portfolio-details-section {
+
+  .card {
+    border: none;
+  }
+
+  .p-card {
+    background: #FAFAFA !important;
+    box-shadow: none;
+
+    .p-card-body {
+      padding: 0 1rem;
+    }
+  }
+
+  .inner-card {
+    .p-card {
+      .p-card-body, .p-card-content {
+        padding: 0;
+      }
+    }
+  }
+}
+
 body {
   margin: 0;
   font-family: "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans",
@@ -29,11 +53,11 @@ h2.heading {
   letter-spacing: 1px;
 }
 
-.about-me-section, .resume-download-section, .contact-section {
+.about-me-section, .resume-download-section, .contact-section, .portfolio-section {
   background-color: #FAFAFA;
 }
 
-.about-me-button a span, .resume-button a span{
+.about-me-button a span, .resume-button a span, .project-detail-button a span, .hire-me-button a span{
   font-weight: 500;
   letter-spacing: 1.25px;
   color: #ffffff;
@@ -122,12 +146,12 @@ body .theme-dark {
 
 
   /* About me Dark Theme Starts */
-  .about-me-section, .resume-download-section, .contact-section {
+  .about-me-section, .resume-download-section, .contact-section, .portfolio-section {
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
   }
 
   .sidenav-content, .about-me-section, .overview-section, .resume-download-section,
-  .resume-section, .contact-section, .contact-form-section {
+  .resume-section, .contact-section, .contact-form-section, .portfolio-details-section {
     background-color: #101921;
   }
 

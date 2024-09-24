@@ -105,6 +105,16 @@ hr.sidebar-hr {
   transition: .3s ease-out;
 }
 
+.sidenav .hire-me-button {
+  .btn-primary {
+    background-color: #43936F;
+  }
+
+  .btn-primary:hover {
+    background-color: #2E6B55;
+  }
+}
+
 .form-check-input {
   cursor: pointer;
   height: 30px;
