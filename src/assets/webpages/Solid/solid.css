@@ -1,0 +1,218 @@
+.navbar-default {
+   position: fixed;
+    width: 100%;
+    z-index: 3;
+}
+
+.bg-1 {
+    background-color:rgb(56,68,82);
+    text-transform: uppercase;
+    font-family:sans-serif !important;
+    padding:10px 0px 10px 0px;
+}
+
+.navbar-left {
+    font-size: 19px;
+    font-weight: 600;
+    padding-top:10px;
+    text-decoration: none !important;
+}
+
+.navbar-right {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.navbar-left:hover {
+    color:rgb(94,94,94) !important;
+    transition:1s ease-out;
+}
+
+.bg-1 a {
+    color:white !important;
+}
+
+.navbar-right a:hover {
+    color:rgb(2,177,252) !important;
+    transition:1s ease-out;
+}
+
+.active a {
+    color:rgb(2,177,252) !important;
+    background-color:rgb(56,68,82) !important;
+}
+
+.dropdown-menu {
+    background-color:rgb(56,68,82) !important;
+}
+
+.dropdown-menu li a:hover {
+    color:black !important;
+    transition:1s ease-out;
+}
+
+.bg-2 {
+    background-color:rgb(0,179,254);
+    margin-top:-20px;
+    color:white;
+}
+
+.bg-2 h3 {
+    padding-top:20px;
+}
+
+.bg-2 h4 {
+    font-size: 14px;
+    padding-top:10px;
+}
+
+.width {
+    width:40%;
+}
+
+.bg-4 {
+    margin-top:80px;
+    z-index: -1;
+}
+
+.bg-4 h4 {
+    font-weight: bold !important;
+}
+
+.fa {
+    color:rgb(0,179,254);
+}
+
+.btn-default , .btn-default-1 {
+    background-color:rgb(56,68,82);
+    color:white;
+    margin-top:30px;
+    font-weight: bold;
+}
+
+.btn-default:hover , .btn-default-1:hover {
+    background-color:rgb(0,179,254);
+    transition:1s ease-out;
+}
+
+.latest {
+    color:rgb(56,68,82);
+    margin-top:130px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.image-navigate {
+    width:100%;
+    height:auto;
+    margin:auto;
+}
+
+.faq-section {
+    width: auto;
+    padding: 3rem 0 0 3rem;
+}
+
+.bg-5 {
+    margin:70px 170px 0px 170px;
+    color:rgb(56,68,82);
+}
+
+.bg-5 h4 {
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.h-line {
+    border-bottom: 2px solid rgb(56,68,82);
+    width:80%;
+    margin-bottom: 5px;
+}
+
+.parap a {
+    color:darkturquoise;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.parap a:hover {
+    color:darkslateblue;
+    transition: 1s ease-out;
+}
+
+.back-image {
+    background-image: url(t-back.jpg);
+    min-height: 400px;
+    margin-top:90px;
+    padding:40px 0px 40px 0px;
+}
+
+.com {
+    color:white;
+}
+
+.para2 {
+    padding-top:30px;
+    color:white;
+    width:55%;
+    font-size: 15px;
+    line-height: 30px;
+}
+
+.web {
+    color:white;
+    font-weight: bold;
+}
+
+.web a {
+    color:burlywood;
+    text-decoration: none;
+}
+
+.web a:hover {
+    color:crimson;
+    transition:1s ease-out;
+}
+
+.bg-6 {
+    margin-top:60px;
+    color:rgb(56,68,82);
+    margin-bottom: 60px;
+}
+
+.bg-6 h3 {
+    font-weight:bold;
+    padding-bottom: 40px;
+}
+
+.bg-7 {
+    background-color:rgb(56,68,82);
+}
+
+.bg-8 {
+    color:white;
+    margin:50px 20px 10px 70px;
+}
+
+.social {
+    color:white;
+    padding:10px;
+}
+
+.social .fa {
+    color:rgb(170,170,170);
+    padding:10px;
+}
+
+.social .fa:hover {
+    color:rgb(0,179,254);
+}
+
+.line-h {
+    border-bottom: 2px solid white;
+}
+
+.bg-8 p {
+    padding-top:25px;
+    color:rgb(153,201,194);
+}
