@@ -17,8 +17,21 @@
   </section>
   <section class="portfolio-details-section px-3 py-5 p-md-5">
     <div class="container">
-      <div class="card-wrapper">
-        <p-card *ngFor="let card of cards" class="card">
+      <div class="text-center">
+        <ul class="filters mb-5 mx-auto ps-0">
+          <li class="type mb-3 mb-lg-0" (click)="filterCards('all')"
+              [ngClass]="{'active': activeTab === 'all'}">All</li>
+          <li class="type mb-3 mb-lg-0" (click)="filterCards('frontend')"
+              [ngClass]="{'active': activeTab === 'frontend'}">Frontend</li>
+          <li class="type mb-3 mb-lg-0" (click)="filterCards('backend')"
+              [ngClass]="{'active': activeTab === 'backend'}">Backend</li>
+          <li class="type mb-3 mb-lg-0" (click)="filterCards('fullstack')"
+              [ngClass]="{'active': activeTab === 'fullstack'}">Full Stack</li>
+        </ul>
+      </div>
+      <div class="card-wrapper" [@cardAnimation]="filteredProjects?.length">
+        <p-card *ngFor="let card of filteredProjects" class="card" [attr.data-filter]="card?.filterType"
+        [hidden]="!card?.visible">
           <div class="card-content">
             <div class="image-container">
                 <img [src]="card?.imageUrl" alt="Project Image" class="card-image" style="max-height: 150px;"/>
