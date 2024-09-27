@@ -22,7 +22,7 @@ import {animate, query, stagger, style, transition, trigger} from "@angular/anim
 export class PortfolioComponent implements OnInit {
   cards = [
     {
-      title: 'Project 1',
+      title: 'Pentagon College',
       description: 'This application is a homepage for one of the College, providing a comprehensive overview of the institution.',
       imageUrl: 'assets/images/pentagon.jpg',
       pageUrl: 'assets/webpages/College/index.html',
@@ -31,7 +31,7 @@ export class PortfolioComponent implements OnInit {
       visible: true
     },
     {
-      title: 'Project 2',
+      title: 'Bardiya National Park',
       description: 'Discover Bardiya: A comprehensive travel website showcasing the natural beauty and wildlife of Bardiya, ' +
         'Nepal.',
       imageUrl: 'assets/images/bardiya.jpg',
@@ -41,7 +41,7 @@ export class PortfolioComponent implements OnInit {
       visible: true
     },
     {
-      title: 'Project 3',
+      title: 'Sports UI',
       description: 'Application for Sports Services, offering information about the services provided by the business.',
       imageUrl: 'assets/images/sport.jpg',
       pageUrl: 'assets/webpages/Sports/sports.html',
@@ -50,7 +50,7 @@ export class PortfolioComponent implements OnInit {
       visible: true
     },
     {
-      title: 'Project 4',
+      title: 'Bootstrap 3',
       description: 'Early Bootstrap Days. Started with Bootstrap 3 to get hands dirty with responsive web application.',
       imageUrl: 'assets/images/bootstrap.jpg',
       pageUrl: 'assets/webpages/Solid/bootstrap.html',
@@ -59,11 +59,48 @@ export class PortfolioComponent implements OnInit {
       visible: true
     },
     {
-      title: 'Project 5',
+      title: 'Hospital UI',
       description: 'Single Page Application for medical institution adopting mobile first approach.',
       imageUrl: 'assets/images/medical.jpg',
       pageUrl: 'assets/webpages/Medical/medical.html',
       repoUrl: 'https://gitlab.com/single-page-web-designs/medilab',
+      filterType: 'frontend',
+      visible: true
+    },
+    {
+      title: 'Login UI',
+      description: 'Login UI integrated with JWT. Made use of reactive form with strong validation',
+      imageUrl: 'assets/images/login.png',
+      pageUrl: 'https://e-commerce-frontend-jj1w.onrender.com',
+      repoUrl: 'https://gitlab.com/angular-and-java-spring-boot/e-commerce-frontend',
+      filterType: 'frontend',
+      visible: true
+    },
+    {
+      title: 'JWT Authentication',
+      description: 'JWT authentication and authorization mechanism applicable for any login system.',
+      imageUrl: 'assets/images/jwt.jpg',
+      pageUrl: 'https://e-commerce-frontend-jj1w.onrender.com',
+      repoUrl: 'https://gitlab.com/angular-and-java-spring-boot/backend-base',
+      filterType: 'backend',
+      visible: true
+    },
+    {
+      title: 'My Portfolio',
+      description: 'Mobile first responsive UI showing my personal portfolio website integrated with option ' +
+        'for dark theme.',
+      imageUrl: 'assets/images/portfolio.jpg',
+      pageUrl: 'https://devsushan.onrender.com',
+      repoUrl: 'https://gitlab.com/angular-and-java-spring-boot/my-portfolio',
+      filterType: 'frontend',
+      visible: true
+    },
+    {
+      title: 'Simple Email Sender',
+      description: 'Automated email sender for any frontend application (provided: message and destination email).',
+      imageUrl: 'assets/images/email.jpg',
+      pageUrl: 'https://devsushan.onrender.com/contact',
+      repoUrl: 'https://gitlab.com/angular-and-java-spring-boot/simple-email-sender',
       filterType: 'backend',
       visible: true
     }
