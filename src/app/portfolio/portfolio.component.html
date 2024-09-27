@@ -25,8 +25,6 @@
               [ngClass]="{'active': activeTab === 'frontend'}">Frontend</li>
           <li class="type mb-3 mb-lg-0" (click)="filterCards('backend')"
               [ngClass]="{'active': activeTab === 'backend'}">Backend</li>
-          <li class="type mb-3 mb-lg-0" (click)="filterCards('fullstack')"
-              [ngClass]="{'active': activeTab === 'fullstack'}">Full Stack</li>
         </ul>
       </div>
       <div class="card-wrapper" [@cardAnimation]="filteredProjects?.length">
