@@ -22,6 +22,15 @@ import {animate, query, stagger, style, transition, trigger} from "@angular/anim
 export class PortfolioComponent implements OnInit {
   cards = [
     {
+      title: 'EW Team Management',
+      description: 'Provide an easy, automated way to divide your players based on their position and estimated ratings',
+      imageUrl: 'assets/images/ew_logo.png',
+      pageUrl: 'https://ew-team-manager.onrender.com',
+      repoUrl: 'https://gitlab.com/angular-and-java-spring-boot/ew-team-manager',
+      filterType: 'frontend',
+      visible: true
+    },
+    {
       title: 'Pentagon College',
       description: 'This application is a homepage for one of the College, providing a comprehensive overview of the institution.',
       imageUrl: 'assets/images/pentagon.jpg',
