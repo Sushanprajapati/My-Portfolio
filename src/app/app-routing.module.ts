@@ -5,6 +5,7 @@ import {AboutMeComponent} from "./about-me/about-me.component";
 import {PortfolioComponent} from "./portfolio/portfolio.component";
 import {ContactComponent} from "./contact/contact.component";
 import {ResumeComponent} from "./resume/resume.component";
+import { DhimeyTaalComponent } from './dhimey-taal/dhimey-taal.component';
 
 const routes: Routes = [
   // { path: 'home', component: NavigationComponent},
@@ -12,6 +13,7 @@ const routes: Routes = [
   { path: 'portfolio', component: PortfolioComponent},
   { path: 'resume', component: ResumeComponent},
   { path: 'contact', component: ContactComponent},
+  { path: 'dhimey-taal', component: DhimeyTaalComponent},
 
   { path: '', redirectTo: '/about', pathMatch: 'full'}, // Redirect to 'about' by default
   { path: '**', redirectTo: '/about' }  // Redirect to 'about' to handle 404
