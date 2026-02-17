@@ -1,0 +1,318 @@
+[
+  {
+    "taal": "Dyo Taal",
+    "nepaliName": "द्यो ताल",
+    "id": "1",
+    "nepalLines": [
+      "ताता खोता खोता ताखो ताघु घुना खोता ताखो ता",
+      "खोता ताखो ताता खोता खोता ताखो ताघु घुना खोता ताखो ता",
+      "खोता ताखो घुना, खोता ताखो घुना",
+      "खोता ताखो घु घु नाघु, ताघु नाता घु",
+      "घु ताघु, घुना ताखो नाघु घुना ताखो नाता",
+      "ताता खोता ताखो ताता खोता ताखो ताघु",
+      "घुना ताखो नाघु घुना ताखो नाता",
+      "ताता खोता ताखो ताता खोता ताखो ताघु",
+      "घुना खोता ताखो ताता खोता ताखो नाता खो",
+      "ताघु नाताता, खोता घु नाताता",
+      "घु नाता खोखो ताखो, ताखो नाता घु"
+    ],
+    "englishLines": [
+      "TaaTaa KhoTaa KhoTaa TaaKho TaaGhuun GhuunNaa KhoTaa TaaKho Taa",
+      "KhoTaa TaaKho TaaTaa KhoTaa KhoTaa TaaKho TaaGhuun GhuunNaa KhoTaa TaaKho Taa",
+      "KhoTaa TaaKho GhuunNaa, KhoTaa TaaKho GhuunNaa",
+      "KhoTaa TaaKho Ghuun Ghuun NaaGhuun, TaaGhuun NaaTaa Ghuun",
+      "Ghuun TaaGhuun, Ghuun NaaTaaKho NaaGhuun Ghuun NaaTaaKho NaaTaa",
+      "TaaTaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho TaaGhuun",
+      "Ghuun NaaTaaKho NaaGhuun Ghuun NaaTaaKho NaaTaa",
+      "TaaTaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho TaaGhuun",
+      "GhuunNaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho NaaTaa Kho",
+      "TaaGhuun NaaTaaTaa, KhoTaa Ghuun NaaTaaTaa",
+      "Ghuun NaaTaa KhoKho TaaKho, TaaKho NaaTaa Ghuun."
+    ],
+    "media": "assets/dhimey_taal/dyo_taal/audio/Dyo Taal 1 - Tata Kho ta.mp3"
+  },
+  {
+    "taal": "Dyo Taal",
+    "nepaliName": "द्यो ताल",
+    "id": "2",
+    "nepalLines": [
+      "( घुना ताघु घुना ताता )२",
+      "ताता खोता ताखो ताता खोता ताखो ताघु",
+      "( घुना ताघु घुना ताता )२",
+      "ताता खोता ताखो ताता खोता ताखो ताघु",
+      "घुना खोता ताखो ताता खोता ताखो नाता खो",
+      "ताघु नाताता, खोता घु नाताता",
+      "घु नाता खोखो ताखो, ताखो नाता घु"
+    ],
+    "englishLines": [
+      "( GhuunNaa TaaGhuun GhuunNaa TaaTaa )2",
+      "TaaTaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho TaaGhuun",
+      "( GhuunNaa TaaGhuun GhuunNaa TaaTaa )2",
+      "TaaTaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho TaaGhuun",
+      "GhuunNaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho NaaTaa Kho",
+      "TaaGhuun NaaTaaTaa, KhoTaa Ghuun NaaTaaTaa",
+      "Ghuun NaaTaa KhoKho TaaKho, TaaKho NaaTaa Ghuun."
+    ],
+    "media": "assets/dhimey_taal/dyo_taal/audio/Dyo Taal 2 - GhuNaa TaaGhuu GhuNaa TaaTaa.mp3"
+  },
+  {
+    "taal": "Dyo Taal",
+    "nepaliName": "द्यो ताल",
+    "id": "3",
+    "nepalLines": [
+      "( घुना ताता खोता ताता )२",
+      "ताता खोता ताखो ताता खोता ताखो ताघु",
+      "( घुना ताता खोता ताता )२",
+      "ताता खोता ताखो ताता खोता ताखो ताघु",
+      "घुना खोता ताखो ताता खोता ताखो नाता खो",
+      "ताघु नाताता, खोता घु नाताता",
+      "घु नाता खोखो ताखो, ताखो नाता घु"
+    ],
+    "englishLines": [
+      "( GhuunNaa TaaTaa KhoTaa TaaTaa )2",
+      "TaaTaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho TaaGhuun",
+      "( GhuunNaa TaaTaa KhoTaa TaaTaa )2",
+      "TaaTaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho TaaGhuun",
+      "GhuunNaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho NaaTaa Kho",
+      "TaaGhuun NaaTaaTaa, KhoTaa Ghuun NaaTaaTaa",
+      "Ghuun NaaTaa KhoKho TaaKho, TaaKho NaaTaa Ghuun."
+    ],
+    "media": "assets/dhimey_taal/dyo_taal/audio/Dyo Taal 3 - GhuNa TaaTaa Kho TaaTaa.mp3"
+  },
+  {
+    "taal": "Dyo Taal",
+    "nepaliName": "द्यो ताल",
+    "id": "4",
+    "nepalLines": [
+      "( घुना घुना घुना घुना घुना ताखो नाता",
+      "ताघु नाता घुना घुना घुना ताखो नाता )२",
+      "घुना ताखो नाता घु, घुना ताखो नाता घु",
+      "घु घु नाघु, ताघु नाता घु",
+      "घु ताघु, घुना ताखो नाघु घुना ताखो नाता",
+      "ताता खोता ताखो ताता खोता ताखो ताघु",
+      "घुना ताखो नाघु घुना ताखो नाता",
+      "ताता खोता ताखो ताता खोता ताखो ताघु",
+      "घुना खोता ताखो ताता खोता ताखो नाता खो",
+      "ताघु नाताता, खोता घु नाताता",
+      "घु नाता खोखो ताखो, ताखो नाता घु"
+    ],
+    "englishLines": [
+      "( GhuunNaa GhuunNaa GhuunNaa GhuunNaa GhuunNaa TaaKho NaaTaa",
+      "TaaGhuun NaaTaa GhuunNaa GhuunNaa GhuunNaa TaaKho NaaTaa )2",
+      "GhuunNaa TaaKho NaaTaa Ghuun, GhuunNaa TaaKho NaaTaa Ghuun",
+      "Ghuun Ghuun NaaGhuun, TaaGhuun NaaTaa Ghuun",
+      "Ghuun TaaGhuun, Ghuun NaaTaaKho NaaGhuun Ghuun NaaTaaKho NaaTaa",
+      "TaaTaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho TaaGhuun",
+      "Ghuun NaaTaaKho NaaGhuun Ghuun NaaTaaKho NaaTaa",
+      "TaaTaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho TaaGhuun",
+      "GhuunNaa KhoTaa TaaKho TaaTaa KhoTaa TaaKho NaaTaa Kho",
+      "TaaGhuun NaaTaaTaa, KhoTaa Ghuun NaaTaaTaa",
+      "Ghuun NaaTaa KhoKho TaaKho, TaaKho NaaTaa Ghuun."
+    ],
+    "media": "assets/dhimey_taal/dyo_taal/audio/Dyo Taal 4 - ghu na ghu na ghu na.mp3"
+  },
+  {
+    "taal": "Dyo Taal",
+    "nepaliName": "द्यो ताल",
+    "id": "5",
+    "nepalLines": [
+      "( खोता ताखो ताघु, खोता ताखो ताघु, खोता ताखो ताघु",
+      "घुना ताघु ता )२",
+      "( खोता ताखो ताघु, घुना ताघु ता )२",
+      "( खोता ताखो ताघु, ताघु नाताता )२",
+      "खोता घु नाताता",
+      "घु नाता खोखो ताखो, ताखो नाता घु"
+    ],
+    "englishLines": [
+      "( KhoTaa TaaKho TaaGhuun, KhoTaa TaaKho TaaGhuun, KhoTaa TaaKho TaaGhuun",
+      "GhuunNaa TaaGhu Taa )2",
+      "( KhoTaa TaaKho TaaGhuun, GhuunNaa TaaGhu Taa )2",
+      "( KhoTaa TaaKho TaaGhuun, TaaGhuun NaaTaaTaa )2",
+      "KhoTaa Ghuun NaaTaaTaa",
+      "Ghuun NaaTaa KhoKho TaaKho, TaaKho NaaTaa Ghuun."
+    ],
+    "media": "assets/dhimey_taal/dyo_taal/audio/Dyo Taal 5 - khota takho ta ghu.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "1",
+    "nepalLines": [
+      "( ता खोता ध्या घुना, ताता खोता ध्या घुना )*"
+    ],
+    "englishLines": [
+      "( Taa KhoTaa Dhyaa GhuunNaa, TaaTaa KhoTaa Dhyaa GhuunNaa )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/Ta Khota Dhya GhuNa.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "2",
+    "nepalLines": [
+      "( घुना ताघु नाघु ध्या, ता खोता नाघु ध्या)*"
+    ],
+    "englishLines": [
+      "( GhuunNaa TaaGhu NaaGhu Dhyaa, Taa KhoTaa NaaGhu Dhyaa )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/Ghuna Taghu NaGhu Dhya.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "3",
+    "nepalLines": [
+      "( घुना ताखो नाताता खो, ताघु ध्या )२",
+      "( घुना ताखो ना ताखो ना ताखो, ताघु ध्या )२",
+      "( घुना ताखो, ताघु ध्या )२",
+      "घुना खोता खोता खोता, खो ताघु नाता खोता ध्या",
+      "खो.... ताघुध्या"
+    ],
+    "englishLines": [
+      "( GhuunNaa TaaKho NaaTaaTaa Kho, TaaGhu Dhyaa )2",
+      "( GhuunNaa TaaKho Naa TaaKho Naa TaaKho, TaaGhu Dhyaa )2",
+      "( GhuunNaa TaaKho, TaaGhu Dhyaa )2",
+      "GhuunNaa KhoTaa KhoTaa KhoTaa, Kho TaaGhu Nata KhoTaa Dhyaa",
+      "Kho.... TaaGhuDhyaa"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/GhuNa TaaKho NaaTaaTaa Kho.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "4",
+    "nepalLines": [
+      "( घुना घुना ताघु, नाताता खोता ताखो ताघु )*"
+    ],
+    "englishLines": [
+      "( GhuunNaa GhuunNaa TaaGhu, NaaTaaTaa KhoTaa TaaKho TaaGhu )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/GhuNaa GhuNaa TaaGhu, NaaTaaTaa.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "5",
+    "nepalLines": [
+      "( ध्या नाता खोता ताखो, नाताता खोता ताखो)*"
+    ],
+    "englishLines": [
+      "( Dhyaa NaaTaa KhoTaa TaaKho, NaaTaaTaa KhoTaa TaaKho )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/DhyaNaaTaa KhoTaa TaaKho, NaTaTa KhoTaa.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "6",
+    "nepalLines": [
+      "( ध्या ताघु ध्या ना, खोताता खोताता",
+      "ध्या ताघु ध्या ना, खोता खोता खोताता )*"
+    ],
+    "englishLines": [
+      "( Dhyaa TaaGhu Dhyaa Naa, KhoTaaTaa KhoTaaTaa",
+      "Dhyaa TaaGhu Dhyaa Naa, KhoTaa KhoTaa KhoTaaTaa )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/Dhyaa TaaGhu DhyaaNaa KhoTaTa Khotata.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "7",
+    "nepalLines": [
+      "( ध्या ताघु ध्या ना, खोता ताखो नाताखो नाता घुना खो,",
+      "ना ताघु )*"
+    ],
+    "englishLines": [
+      "( Dhyaa TaaGhu Dhyaa Naa, KhoTaa TaaKho NaaTaaKho NaaTaa GhuunNaa Kho,",
+      "Naa TaaGhu )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/Dhyaa TaaGhu DhyaNaa KhoTaa TaaKho.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "8",
+    "nepalLines": [
+      "( खो ताखो नाता, ताता खोता घुना )*",
+      "( खो ताखो नाता, खो ताखो नाता )*",
+      "खोता घुना घुना,",
+      "ताता खोता घुना घुना",
+      "ताता घुना ताघु नाघु, ताघुनाता घुना घुना"
+    ],
+    "englishLines": [
+      "( Kho TaaKho NaaTaa, TaaTaa KhoTaa GhuunNaa )*",
+      "( Kho TaaKho NaaTaa, Kho TaaKho NaaTaa )*",
+      "KhoTaa GhuunNaa GhuunNaa,",
+      "TaaTaa KhoTaa GhuunNaa GhuunNaa",
+      "TaaTaa GhuunNaa TaaGhu NaaGhu, TaaGhu NaaTaa GhuunNaa GhuunNaa"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/Kho TaaKho NaaTaa Kho TaaKho NaaTaa.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "9",
+    "nepalLines": [
+      "( घु नाता घु नाता, खोता ताखो ताघु )*"
+    ],
+    "englishLines": [
+      "( Ghuun NaaTaa Ghuun NaaTaa, KhoTaa TaaKho TaaGhu )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/GhuuNaaTaa GhuuNaaTaa KhoTaa TaaKhoo.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "10",
+    "nepalLines": [
+      "( खोता ताखो ताघु, नाताता खोता घुना, खोता ताखो ताघु ध्या )*"
+    ],
+    "englishLines": [
+      "( KhoTaa TaaKho TaaGhu, NaaTaaTaa KhoTaa GhuunNaa, KhoTaa TaaKho TaaGhu Dhyaa )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/KhooTaa TaaKhoo TaaGhuu NaaTaaTaa.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "11",
+    "nepalLines": [
+      "( ध्या नाता खोता ताखो ताखो ता",
+      "ताखो नाताता खोता ताखो ता ध्या ना ध्या )*"
+    ],
+    "englishLines": [
+      "( Dhyaa NaaTaa KhoTaa TaaKho TaaKho Taa",
+      "TaaKho NaaTaaTaa KhoTaa TaaKho TaaDhyaa NaaDhyaa )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/Dhyaa NaaTaa KhoTaa TaaKhoo TaaKho Taa.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "12",
+    "nepalLines": [
+      "( घु नाता घु नाता )*"
+    ],
+    "englishLines": [
+      "( Ghuun NaaTaa Ghuun NaaTaa )*"
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/Ghuu NaaTaa Ghu NaaTaa.mp3"
+  },
+  {
+    "taal": "Pra Taal 1",
+    "nepaliName": "प्रताल १",
+    "id": "13",
+    "nepalLines": [
+      "खोता खोता ताघु, खोता खोता ताघु",
+      "घुना खोता खोता खोता खो ताघु नाता खोता घु"
+    ],
+    "englishLines": [
+      "KhoTaa KhoTaa TaaGhu, KhoTaa KhoTaa TaaGhu",
+      "GhuunNaa KhoTaa KhoTaa KhoTaa Kho TaaGhu NaaTaa KhoTaa Ghuun."
+    ],
+    "media": "assets/dhimey_taal/pra_taal_1/audio/KhoTaa KhoTaa TaaGhuu KhoTaa KhoTaa.mp3"
+  }
+]
+
+
