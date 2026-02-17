@@ -270,4 +270,115 @@ body .theme-dark {
     linear-gradient(to right, rgba(20, 31, 41, 0) 70%, rgba(20, 31, 41, 1));
     //pointer-events: none; /* Allow clicks to pass through */
   }
+
+  // Dhimey Taal Component Dark Theme Overrides
+  .taal-list {
+    color: #B9BCBF;
+
+    .muted {
+      color: rgba(255,255,255,0.7) !important;
+    }
+  }
+
+  .taal-list__header h2 {
+    color: #ffffff !important;
+  }
+
+  .taal-item {
+    background: transparent;
+    box-shadow: none;
+    border: 1px solid rgba(255,255,255,0.04);
+    color: inherit;
+
+    &__eng {
+      color: rgba(255,255,255,0.8) !important;
+    }
+
+    &__error {
+      color: #ff8a80;
+    }
+  }
+
+  .accordion {
+    &__header {
+      background: transparent;
+      border-bottom-color: rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.87);
+
+      &:hover {
+        background: rgba(255,255,255,0.05);
+      }
+    }
+
+    &__title {
+      color: rgba(255,255,255,0.87);
+    }
+
+    &__icon {
+      &::after {
+        color: rgba(255,255,255,0.6);
+      }
+    }
+
+    &__content {
+      background: transparent;
+    }
+  }
+
+  .taal-col {
+    &.nepal {
+      color: rgba(255, 255, 255, 0.8) !important;
+    }
+
+    &.eng {
+      color: rgba(255,255,255,0.8) !important;
+    }
+  }
+
+  .taal-divider {
+    background: rgba(255,255,255,0.1);
+  }
+
+  /* Tabs color overrides in dark theme to match portfolio filters */
+  .taal-list {
+    .taal-tabs {
+      .tab {
+        color: #B9BCBF !important; /* light gray for inactive tabs in dark mode */
+      }
+
+      .tab:hover {
+        color: #ffffff !important;
+      }
+
+      .tab.active {
+        color: $primary-background-color !important;
+      }
+
+      .tab::after {
+        background: $primary-background-color !important;
+      }
+
+      .tab--all {
+        color: #B9BCBF !important;
+      }
+    }
+
+    .tabs-scroll-indicator {
+      &--left {
+        background: linear-gradient(to right, rgba(16, 25, 33, 0.9), transparent);
+
+        &::before {
+          border-color: transparent #B9BCBF transparent transparent;
+        }
+      }
+
+      &--right {
+        background: linear-gradient(to left, rgba(16, 25, 33, 0.9), transparent);
+
+        &::before {
+          border-color: transparent transparent transparent #B9BCBF;
+        }
+      }
+    }
+  }
 }
