@@ -34,7 +34,10 @@ export class DhimeyTaalComponent implements OnInit, OnDestroy {
   private tabLabelIntervalId: number | null = null;
   private pdfByFolder: Record<string, string> = {
     'assets/dhimey_taal/dyo_taal': 'द्यो-ताल-Dyo-Taal.pdf',
-    'assets/dhimey_taal/pra_taal_1': 'प्रताल-१ - Prataal - 1.pdf'
+    'assets/dhimey_taal/pra_taal_1': 'प्रताल-१ - Prataal - 1.pdf',
+    'assets/dhimey_taal/likhi_taal': 'लिखिं - Likhi - Taal.pdf',
+    'assets/dhimey_taal/dyo_chahilegu': 'द्यो चाहिलेगु - Dyo Chahilegu.pdf',
+    'assets/dhimey_taal/prataal_extra': 'Prataal Extra.pdf'
   };
 
   // keep reference to currently playing audio so only one plays at a time
