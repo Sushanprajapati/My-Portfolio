@@ -412,6 +412,26 @@
       "GhuunNaa GhuunNaa GhuunNaa GhuunNaa Ghu )*"
     ],
     "media": "assets/dhimey_taal/prataal_extra/audio/Taa KhoTaa GhuNaa KhoTaa Ghuu.mp3"
+  },
+  {
+    "taal": "Pra Taal Extra",
+    "nepaliName": "प्रा ताल एक्स्ट्रा",
+    "id": "2",
+    "nepalLines": [
+      "( ( खो ताता खोखो ताता खो, ताघु ध्या )२",
+      "( खो ताता खोखो ताता खोता ताखो ध्या ताघु )२",
+      "ध्या खोता ताखो ध्या, खोता ताखो ध्या",
+      "खो ताता खोखो ताता खो.. ताघु नाता खोता ध्या",
+      "खो, ताघु ध्या )*"
+    ],
+    "englishLines": [
+      "(Kho TaaTaa KhoKho TaaTaa Kho, TaaGhuu Dhyaa) 2",
+      "(Kho TaaTaa KhoKho TaaTaa KhoTaa TaaKho Dhyaa TaaGhuu) 2",
+      "Dhyaa KhoTaa TaaKho Dhyaa, KhoTaa TaaKho Dhyaa",
+      "Kho TaaTaa KhoKho TaaTaa Kho.. TaaGhuu NaaTaa KhoTaa Dhyaa",
+      "Kho, TaaGhuu Dhyaa"
+    ],
+    "media": "assets/dhimey_taal/prataal_extra/audio/Kho TaaTaa KhoKho TaaTaa.mp3"
   }
 ]
 
