@@ -432,6 +432,30 @@
       "Kho, TaaGhuu Dhyaa"
     ],
     "media": "assets/dhimey_taal/prataal_extra/audio/Kho TaaTaa KhoKho TaaTaa.mp3"
+  },
+  {
+    "taal": "Pra Taal Extra",
+    "nepaliName": "प्रा ताल एक्स्ट्रा",
+    "id": "3",
+    "nepalLines": [
+      "( ताघु नाता खोता ताखो, ताता खोता ताता",
+      "ताघु नाता खोता ताखो ता, खोता ताखो",
+      "घु नाघु नाता खोता, घु नाघु नाता खोता",
+      "घु नाघु नाघु ता( read as खो) , ता ता ) *",
+
+      "ताता घुघु नाघु ता( read as खो)",
+      "ताता घुना ताघु नाघु ता( read as खो)"
+    ],
+    "englishLines": [
+      "(TaaGhuu NaaTaa KhoTaa TaaKho, TaaTaa KhoTaa TaaTaa",
+      "TaaGhuu NaaTaa KhoTaa TaaKho Taa",
+      "KhoTaa TaaKho, Ghuu NaaGhuu NaaTaa KhoTaa, Ghuu NaaGhuu NaaTaa KhoTaa",
+      "Ghuu NaaGhuu NaaGhuu Taa (read as Kho), Taa Taa) *",
+
+      "TaaTaa GhuuGhuu NaaGhuu Taa (read as Kho)",  
+      "TaaTaa GhuuNaa TaaGhuu NaaGhuu Taa (read as Kho)"  
+    ],
+    "media": "assets/dhimey_taal/prataal_extra/audio/TaaGhuu NaaTaa KhoTaa.mp3"
   }
 ]
 
